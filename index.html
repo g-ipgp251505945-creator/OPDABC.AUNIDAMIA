@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objek Pembelajaran Digital (OPD) - Alat Berfikir Cemerlang</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FAF6F0; /* Cream background */
+        }
+        .font-serif-elegant {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom pastel colors classes for smooth styling override if needed */
+        .bg-blush { background-color: #FFF0F5; }
+        .bg-mint { background-color: #E8F5E9; }
+        .bg-lavender { background-color: #F3E5F5; }
+    </style>
+</head>
+<body class="text-gray-700 min-h-screen flex flex-col justify-between selection:bg-pink-200">
+    <div class="fixed top-0 left-0 w-32 h-32 opacity-20 pointer-events-none text-pink-300 p-4">🌸</div>
+    <div class="fixed bottom-0 right-0 w-32 h-32 opacity-20 pointer-events-none text-green-300 p-4 text-right text-4xl">🌿</div>
+    
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-xs border-b border-pink-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between py-4 space-y-3 md:space-y-0">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl">🌸</span>
+                    <h1 class="font-serif-elegant text-xl md:text-2xl font-bold text-pink-700 tracking-wide">Objek Pembelajaran Digital (OPD)</h1>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2">
+                    <!-- BUTANG BIODATA DI BARISAN PERTAMA -->
+                    <button onclick="switchPage('biodata')" id="nav-biodata" class="nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:bg-rose-50 text-gray-600 hover:text-rose-700 border border-transparent">👤 Biodata Diri</button>
+                    
+                    <button onclick="switchPage('swot')" id="nav-swot" class="nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:bg-pink-50 text-gray-600 hover:text-pink-700 border border-transparent">🌸 ABC 1: SWOT</button>
+                    <button onclick="switchPage('pal')" id="nav-pal" class="nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:bg-green-50 text-gray-600 hover:text-green-700 border border-transparent">🌿 ABC 2: PAL</button>
+                    <button onclick="switchPage('pmi')" id="nav-pmi" class="nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:bg-purple-50 text-gray-600 hover:text-purple-700 border border-transparent">✨ ABC 3: PMI</button>
+                    <button onclick="switchPage('smb')" id="nav-smb" class="nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:bg-amber-50 text-gray-600 hover:text-amber-700 border border-transparent">⛰️ ABC 4: SMB</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="max-w-5xl mx-auto px-4 py-8 w-full grow">
+        
+        <!-- Sub-navigation container -->
+        <div id="sub-nav-container" class="flex justify-center space-x-4 mb-8 hidden">
+            <button onclick="switchSubPage('aktiviti')" id="sub-nav-aktiviti" class="sub-nav-btn px-6 py-2 rounded-xl font-medium shadow-xs border transition-all duration-300 bg-white border-pink-200 text-pink-700">📖 Aktiviti</button>
+            <button onclick="switchSubPage('penilaian')" id="sub-nav-penilaian" class="sub-nav-btn px-6 py-2 rounded-xl font-medium shadow-xs border transition-all duration-300 bg-gray-50 border-gray-200 text-gray-500 hover:bg-pink-50 hover:text-pink-600">📝 Penilaian</button>
+        </div>
+
+        <!-- HALAMAN BIODATA DIRI -->
+        <div id="page-biodata" class="main-page space-y-6">
+            <div class="bg-white p-6 md:p-8 rounded-2xl shadow-xs border border-rose-100">
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+                    <!-- Ruangan Gambar -->
+                    <div class="w-48 h-64 shrink-0 rounded-2xl overflow-hidden border-4 border-rose-100 shadow-sm bg-stone-50">
+                        <img src="https://i.postimg.cc/mZ6j0D5G/6215518332966866789.jpg" alt="Gambar Nur Auni Damia" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Ruangan Maklumat Biodata -->
+                    <div class="grow w-full">
+                        <h2 class="font-serif-elegant text-2xl md:text-3xl font-bold text-rose-700 mb-6 border-b border-rose-100 pb-3 text-center md:text-left">👤 Biodata Pelajar</h2>
+                        
+                        <div class="grid grid-cols-1 gap-y-4 text-sm md:text-base">
+                            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-stone-100 pb-2">
+                                <span class="font-semibold text-gray-500">Nama Penuh</span>
+                                <span class="sm:col-span-2 text-gray-800 font-medium">NUR AUNI DAMIA BINTI NASRUL HAKIM</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-stone-100 pb-2">
+                                <span class="font-semibold text-gray-500">No. Kad Pengenalan</span>
+                                <span class="sm:col-span-2 text-gray-800 font-mono">071130140596</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-stone-100 pb-2">
+                                <span class="font-semibold text-gray-500">Angka Giliran / Matrik</span>
+                                <span class="sm:col-span-2 text-gray-800 font-mono">2025152310040 / P251505962</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-stone-100 pb-2">
+                                <span class="font-semibold text-gray-500">Unit / Ambilan</span>
+                                <span class="sm:col-span-2 text-gray-800">BMMB2 / PPISMP OGOS 2025/2030</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-stone-100 pb-2">
+                                <span class="font-semibold text-gray-500">Kod & Nama Kursus</span>
+                                <span class="sm:col-span-2 text-gray-800 font-medium">GKEB1072</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-stone-100 pb-2">
+                                <span class="font-semibold text-gray-500">Nama Pensyarah</span>
+                                <span class="sm:col-span-2 text-gray-800">ENCIK MUHAIMI BIN SUHAILI</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 pb-2">
+                                <span class="font-semibold text-gray-500">Institut Penempatan</span>
+                                <span class="sm:col-span-2 text-gray-800">IPG KAMPUS RAJA MELEWAR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 1: SWOT -->
+        <div id="page-swot" class="main-page hidden space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-pink-100">
+                <h2 class="font-serif-elegant text-2xl font-semibold text-pink-700 mb-2">💡 Mengenali Analisis SWOT</h2>
+                <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                    <strong>SWOT</strong> ialah alat berfikir yang digunakan untuk menganalisis empat elemen penting: 
+                    <span class="text-emerald-600 font-semibold">Strengths (Kekuatan)</span>, 
+                    <span class="text-rose-600 font-semibold">Weaknesses (Kelemahan)</span>, 
+                    <span class="text-amber-600 font-semibold">Opportunities (Peluang)</span>, dan 
+                    <span class="text-indigo-600 font-semibold">Threats (Ancaman)</span>. Sesuai untuk membina kemahiran membaca yang kritis!
+                </p>
+            </div>
+            <div id="swot-aktiviti" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-pink-50">
+                    <div class="flex justify-between items-center border-b border-gray-100 pb-3 mb-4">
+                        <h3 class="font-serif-elegant text-xl font-bold text-gray-800">Analisis SWOT Berdasarkan Bahan Bacaan</h3>
+                        <span class="bg-pink-100 text-pink-700 text-xs font-semibold px-3 py-1 rounded-full">Kemahiran Membaca</span>
+                    </div>
+                    <div class="bg-amber-50/50 p-4 rounded-xl mb-4 border border-amber-100 text-xs text-amber-800 space-y-1">
+                        <p><strong>📌 Objektif:</strong> Murid dapat membaca dan memahami petikan sebelum membuat analisis SWOT berdasarkan pemahaman dan pandangan sendiri.</p>
+                        <p><strong>📝 Arahan:</strong> (1) Baca petikan dengan teliti. (2) Lengkapkan analisis SWOT mengikut pendapat anda. (3) Tiada jawapan betul/salah.</p>
+                    </div>
+                    
+                    <div class="bg-stone-50 p-5 rounded-xl border border-stone-200 shadow-inner mb-6">
+                        <h4 class="font-bold text-center text-gray-800 mb-2">Petikan Rencana: Program Sudut Bacaan Digital</h4>
+                        <p class="text-sm text-gray-600 leading-relaxed text-justify">
+                            Sekolah Kebangsaan Seri Bestari melaksanakan Program Sudut Bacaan Digital untuk meningkatkan minat membaca dalam kalangan murid. Program ini mendapat sokongan penuh daripada Persatuan Ibu Bapa dan Guru (PIBG) yang menyumbangkan beberapa peranti tablet. Murid-murid kini boleh mengakses ribuan e-buku secara percuma semasa waktu rehat. Walau bagaimanapun, pihak sekolah menghadapi kekangan capaian internet Wi-Fi yang kadangkala perlahan dan tidak stabil. Terdapat juga segelintir murid yang menyalahgunakan tablet untuk bermain permainan video mini tersembunyi. Namun begitu, beberapa syarikat teknologi tempatan telah mula menyatakan minat untuk menaja sistem rangkaian yang lebih baik pada masa hadapan, sekali gus membuka peluang kepada transformasi digital yang lebih menyeluruh.
+                        </p>
+                    </div>
+                    <form id="swot-form" onsubmit="submitSwotRefleksi(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-emerald-50/50 p-4 rounded-xl border border-emerald-100">
+                                <label class="block font-medium text-emerald-800 mb-1">💪 Strength (Kekuatan)</label>
+                                <textarea required class="w-full p-2 bg-white rounded-lg border border-emerald-200 focus:outline-emerald-300 text-sm" rows="3" placeholder="Apakah kelebihan program ini?"></textarea>
+                            </div>
+                            <div class="bg-rose-50/50 p-4 rounded-xl border border-rose-200">
+                                <label class="block font-medium text-rose-800 mb-1">⚠️ Weakness (Kelemahan)</label>
+                                <textarea required class="w-full p-2 bg-white rounded-lg border border-rose-200 focus:outline-rose-300 text-sm" rows="3" placeholder="Apakah kelemahan/masalah yang dihadapi?"></textarea>
+                            </div>
+                            <div class="bg-amber-50/50 p-4 rounded-xl border border-amber-100">
+                                <label class="block font-medium text-amber-800 mb-1">🚀 Opportunity (Peluang)</label>
+                                <textarea required class="w-full p-2 bg-white rounded-lg border border-amber-200 focus:outline-amber-300 text-sm" rows="3" placeholder="Apakah peluang luar yang boleh membantu?"></textarea>
+                            </div>
+                            <div class="bg-indigo-50/50 p-4 rounded-xl border border-indigo-100">
+                                <label class="block font-medium text-indigo-800 mb-1">⚡ Threat (Ancaman)</label>
+                                <textarea required class="w-full p-2 bg-white rounded-lg border border-indigo-200 focus:outline-indigo-300 text-sm" rows="3" placeholder="Apakah cabaran/ancaman masa depan?"></textarea>
+                            </div>
+                        </div>
+                        <div class="text-right pt-2">
+                            <button type="submit" class="bg-pink-500 hover:bg-pink-600 text-white font-medium px-6 py-2.5 rounded-xl shadow-xs transition-all duration-300 transform hover:-translate-y-0.5">✅ Hantar Refleksi</button>
+                        </div>
+                    </form>
+                    <div id="swot-success-msg" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-2xl text-center shadow-xs">
+                        <span class="text-3xl block mb-2">🎉</span>
+                        <p class="font-medium">Terima kasih! Refleksi anda telah berjaya dihantar.</p>
+                    </div>
+                </div>
+            </div>
+            <div id="swot-penilaian" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-pink-50">
+                    <h3 class="font-serif-elegant text-xl font-bold text-gray-800 mb-4 pb-2 border-b border-gray-100">📝 Kuiz Membaca SWOT</h3>
+                    
+                    <form id="quiz-form" onsubmit="submitQuiz(event)" class="space-y-6">
+                        <div class="space-y-4" id="quiz-questions-container"></div>
+                        <div class="text-center pt-4">
+                            <button type="submit" class="bg-pink-500 hover:bg-pink-600 text-white font-medium px-8 py-3 rounded-xl shadow-md transition-all duration-300">Hantar Jawapan</button>
+                        </div>
+                    </form>
+                    <div id="quiz-result" class="hidden bg-gradient-to-br from-pink-50 to-purple-50 p-6 rounded-2xl border border-pink-200 text-center shadow-xs space-y-4">
+                        <h4 class="font-serif-elegant text-2xl font-bold text-pink-700">Keputusan Penilaian Anda</h4>
+                        <div class="flex justify-center space-x-8 my-4">
+                            <div class="bg-white p-4 rounded-xl shadow-2xs border border-pink-100">
+                                <span class="text-xs text-gray-400 block uppercase font-bold tracking-wider">Markah</span>
+                                <span id="quiz-score" class="text-3xl font-bold text-pink-600">0/10</span>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl shadow-2xs border border-pink-100">
+                                <span class="text-xs text-gray-400 block uppercase font-bold tracking-wider">Peratus</span>
+                                <span id="quiz-percentage" class="text-3xl font-bold text-purple-600">0%</span>
+                            </div>
+                        </div>
+                        <p id="quiz-motivation" class="text-gray-700 font-medium italic"></p>
+                        <div class="flex justify-center space-x-4 pt-2">
+                            <button onclick="resetQuiz()" class="bg-white hover:bg-gray-50 text-gray-700 border border-gray-300 px-4 py-2 rounded-xl text-sm font-medium transition-all">🔄 Cuba Lagi</button>
+                            <button onclick="switchSubPage('aktiviti')" class="bg-pink-100 hover:bg-pink-200 text-pink-700 px-4 py-2 rounded-xl text-sm font-medium transition-all">📖 Kembali ke Halaman SWOT</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 2: PAL -->
+        <div id="page-pal" class="main-page hidden space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-green-100">
+                <h2 class="font-serif-elegant text-2xl font-semibold text-green-700 mb-2">💡 Mengenali Alat Berfikir PAL</h2>
+                <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                    <strong>PAL</strong> mewakili struktur berfikir tiga dimensi: <span class="font-semibold text-amber-700">Punca</span> (Mengapa), <span class="font-semibold text-rose-700">Akibat</span> (Kesan), dan <span class="font-semibold text-emerald-700">Langkah</span> (Tindakan/Solusi). Alat ini memperkasakan minda murid untuk berfikir secara logik dan berstruktur tinggi.
+                </p>
+            </div>
+            <div id="pal-aktiviti" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-green-50">
+                    <div class="flex justify-between items-center border-b border-gray-100 pb-3 mb-4">
+                        <h3 class="font-serif-elegant text-xl font-bold text-gray-800">Dengar, Fikir dan Kongsi</h3>
+                        <span class="bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full">Kemahiran Mendengar</span>
+                    </div>
+                    <div class="mb-6">
+                        <p class="text-sm text-gray-500 mb-2">🎥 Tonton video kisah pengajaran di bawah:</p>
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden shadow-xs border border-gray-200">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+                        <div class="bg-stone-50 p-3 rounded-xl border border-stone-100 text-center">
+                            <span class="w-7 h-7 bg-green-200 text-green-800 rounded-full flex items-center justify-center mx-auto mb-1 font-bold text-sm">1</span>
+                            <p class="text-xs font-medium">Tonton & Dengar cerita dengan teliti</p>
+                        </div>
+                        <div class="bg-stone-50 p-3 rounded-xl border border-stone-100 text-center">
+                            <span class="w-7 h-7 bg-green-200 text-green-800 rounded-full flex items-center justify-center mx-auto mb-1 font-bold text-sm">2</span>
+                            <p class="text-xs font-medium">Kenal pasti isu & punca masalah</p>
+                        </div>
+                        <div class="bg-stone-50 p-3 rounded-xl border border-stone-100 text-center">
+                            <span class="w-7 h-7 bg-green-200 text-green-800 rounded-full flex items-center justify-center mx-auto mb-1 font-bold text-sm">3</span>
+                            <p class="text-xs font-medium">Fahami akibat daripada tindakan watak</p>
+                        </div>
+                        <div class="bg-stone-50 p-3 rounded-xl border border-stone-100 text-center">
+                            <span class="w-7 h-7 bg-green-200 text-green-800 rounded-full flex items-center justify-center mx-auto mb-1 font-bold text-sm">4</span>
+                            <p class="text-xs font-medium">Fikirkan langkah penyelesaian kreatif</p>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse rounded-xl overflow-hidden shadow-2xs border border-green-100 text-sm">
+                            <thead>
+                                <tr class="bg-green-50 text-green-800">
+                                    <th class="p-3 border-b border-green-100">📌 PUNCA</th>
+                                    <th class="p-3 border-b border-green-100">💥 AKIBAT</th>
+                                    <th class="p-3 border-b border-green-100">🛠️ LANGKAH</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-white">
+                                    <td class="p-3 border-b border-gray-100 text-gray-600">Mengapa sesuatu perkara atau konflik itu berlaku?</td>
+                                    <td class="p-3 border-b border-gray-100 text-gray-600">Apakah kesan atau impak yang terjadi selepas itu?</td>
+                                    <td class="p-3 border-b border-gray-100 text-gray-600">Jika anda berada dalam situasi itu, apakah tindakan alternatif terbaik?</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div id="pal-penilaian" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-green-50">
+                    <h3 class="font-serif-elegant text-xl font-bold text-gray-800 mb-4 pb-2 border-b border-gray-100">📝 Pentaksiran Autentik (Borang PAL)</h3>
+                    
+                    <form id="pal-form" onsubmit="submitPalForm(event)" class="space-y-4">
+                        <div class="space-y-4">
+                            <div class="p-4 bg-amber-50/40 rounded-xl border border-amber-200">
+                                <label class="block font-semibold text-amber-900 mb-1">🔍 PUNCA</label>
+                                <textarea required class="w-full p-3 bg-white border border-amber-200 rounded-lg text-sm focus:outline-amber-400" rows="3" placeholder="Pada pendapat saya, perkara ini berlaku kerana…"></textarea>
+                            </div>
+                            <div class="p-4 bg-rose-50/40 rounded-xl border border-rose-200">
+                                <label class="block font-semibold text-rose-900 mb-1">💥 AKIBAT</label>
+                                <textarea required class="w-full p-3 bg-white border border-rose-200 rounded-lg text-sm focus:outline-rose-400" rows="3" placeholder="Kesan daripada peristiwa tersebut ialah…"></textarea>
+                            </div>
+                            <div class="p-4 bg-emerald-50/40 rounded-xl border border-emerald-200">
+                                <label class="block font-semibold text-emerald-900 mb-1">🛠️ LANGKAH</label>
+                                <textarea required class="w-full p-3 bg-white border border-emerald-200 rounded-lg text-sm focus:outline-emerald-400" rows="3" placeholder="Jika saya berada dalam situasi tersebut, saya akan… kerana…"></textarea>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <button type="submit" class="bg-green-600 hover:bg-green-700 text-white font-medium px-6 py-2.5 rounded-xl shadow-xs transition-all">Hantar Penilaian PAL</button>
+                        </div>
+                    </form>
+                    <div id="pal-success-msg" class="hidden bg-green-50 border border-green-200 text-green-800 p-6 rounded-2xl text-center">
+                        <span class="text-3xl block mb-2">🌿</span>
+                        <p class="font-medium">Tahniah! Borang Pentaksiran Autentik PAL anda telah berjaya dihantar untuk penilaian guru.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 3: PMI -->
+        <div id="page-pmi" class="main-page hidden space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-purple-100">
+                <h2 class="font-serif-elegant text-2xl font-semibold text-purple-700 mb-2">💡 Mengenali Kaedah PMI</h2>
+                <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                    Kaedah <strong>PMI</strong> menggalakkan pemikiran lateral melalui pecahan tiga perspektif objektif: 
+                    <span class="text-emerald-600 font-semibold">Plus (Kelebihan)</span>, 
+                    <span class="text-pink-600 font-semibold">Minus (Kelemahan)</span>, dan 
+                    <span class="text-amber-600 font-semibold">Interesting (Menarik)</span>. Sangat efektif untuk melatih kelancaran bertutur secara rasional.
+                </p>
+            </div>
+            <div id="pmi-aktiviti" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-purple-50">
+                    <div class="flex justify-between items-center border-b border-gray-100 pb-3 mb-4">
+                        <h3 class="font-serif-elegant text-xl font-bold text-gray-800">Bicara PMI (Kemahiran Bertutur)</h3>
+                        <span class="bg-purple-100 text-purple-700 text-xs font-semibold px-3 py-1 rounded-full">Kemahiran Bertutur</span>
+                    </div>
+                    <div class="bg-purple-50/50 border border-purple-100 p-5 rounded-2xl mb-6">
+                        <h4 class="font-bold text-purple-900 mb-2">📢 Situasi Perbincangan:</h4>
+                        <p class="text-sm text-purple-950 italic leading-relaxed">
+                            "Sekolah anda bercadang melaksanakan Program Hari Tanpa Telefon Bimbit selama seminggu dalam kalangan murid untuk memupuk interaksi sosial bersemuka."
+                        </p>
+                    </div>
+                    <h4 class="text-sm font-semibold text-gray-500 mb-3">📋 Kad Panduan Bertutur PMI:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-emerald-50 p-5 rounded-2xl border border-emerald-200 shadow-2xs">
+                            <div class="flex items-center space-x-2 mb-2">
+                                <span class="text-xl">🟢</span>
+                                <h5 class="font-bold text-emerald-800">PLUS (Kelebihan)</h5>
+                            </div>
+                            <p class="text-xs text-emerald-950 leading-relaxed">Apakah kebaikan atau impak positif utama sekiranya program ini dilaksanakan di sekolah anda?</p>
+                        </div>
+                        <div class="bg-pink-50 p-5 rounded-2xl border border-pink-200 shadow-2xs">
+                            <div class="flex items-center space-x-2 mb-2">
+                                <span class="text-xl">🔴</span>
+                                <h5 class="font-bold text-pink-800">MINUS (Kelemahan)</h5>
+                            </div>
+                            <p class="text-xs text-pink-950 leading-relaxed">Apakah kelemahan, kesulitan atau masalah yang mungkin timbul sepanjang minggu tanpa telefon?</p>
+                        </div>
+                        <div class="bg-amber-50 p-5 rounded-2xl border border-amber-200 shadow-2xs">
+                            <div class="flex items-center space-x-2 mb-2">
+                                <span class="text-xl">🟡</span>
+                                <h5 class="font-bold text-amber-800">INTERESTING (Menarik)</h5>
+                            </div>
+                            <p class="text-xs text-amber-950 leading-relaxed">Apakah perkara unik, kreatif atau di luar jangkaan yang menarik untuk diperhatikan daripada situasi ini?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="pmi-penilaian" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-purple-50">
+                    <h3 class="font-serif-elegant text-xl font-bold text-gray-800 mb-4 pb-2 border-b border-gray-100">🎙️ Pentaksiran Simulasi Lisan</h3>
+                    
+                    <div class="bg-stone-50 p-6 rounded-2xl border border-stone-200 text-center space-y-4 mb-6">
+                        <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Simulasi Rakaman Suara Pintar</p>
+                        
+                        <div class="flex justify-center items-center space-x-2">
+                            <span id="record-status-dot" class="w-3 h-3 rounded-full bg-gray-400 block"></span>
+                            <span id="record-status-text" class="text-sm font-medium text-gray-600">Sedia untuk merakam</span>
+                        </div>
+                        
+                        <div class="flex justify-center gap-3">
+                            <button type="button" onclick="controlAudio('start')" id="btn-record-start" class="bg-rose-500 hover:bg-rose-600 text-white px-4 py-2 rounded-xl text-sm font-medium transition-all shadow-xs">🎙️ Mula Rakaman</button>
+                            <button type="button" onclick="controlAudio('stop')" id="btn-record-stop" disabled class="bg-gray-300 text-gray-500 px-4 py-2 rounded-xl text-sm font-medium transition-all cursor-not-allowed">⏹️ Hentikan</button>
+                            <button type="button" onclick="controlAudio('play')" id="btn-record-play" disabled class="bg-gray-300 text-gray-500 px-4 py-2 rounded-xl text-sm font-medium transition-all cursor-not-allowed">▶️ Dengar Semula</button>
+                        </div>
+                    </div>
+                    <form id="pmi-form" onsubmit="submitPmiForm(event)" class="space-y-4">
+                        <div>
+                            <label class="block font-medium text-gray-700 mb-2">Refleksi Metakognitif:</label>
+                            <textarea required class="w-full p-3 bg-white border border-purple-200 rounded-xl text-sm focus:outline-purple-400" rows="3" placeholder="Bagaimanakah penggunaan kaedah PMI membantu anda menyusun idea semasa bertutur?"></textarea>
+                        </div>
+                        <div class="text-right">
+                            <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white font-medium px-6 py-2.5 rounded-xl transition-all shadow-xs">📤 Hantar Respons</button>
+                        </div>
+                    </form>
+                    <div id="pmi-success-msg" class="hidden bg-purple-50 border border-purple-200 text-purple-800 p-6 rounded-2xl text-center">
+                        <span class="text-3xl block mb-2">🎉</span>
+                        <p class="font-medium">Tahniah! Respons lisan anda telah berjaya dihantar. Terima kasih kerana berkongsi pandangan anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HALAMAN 4: SMB -->
+        <div id="page-smb" class="main-page hidden space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-amber-100">
+                <h2 class="font-serif-elegant text-2xl font-semibold text-amber-700 mb-2">💡 Mengenali Soalan Mendaki Bukit (SMB)</h2>
+                <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                    <strong>Soalan Mendaki Bukit (SMB)</strong> diadaptasi daripada reka bentuk Taksonomi Bloom Semakan Semula. Aras penulisan disusun secara berperingkat (Mengingat hingga Mencipta) bagi memandu murid membina struktur esei yang matang dan berwacana tinggi.
+                </p>
+            </div>
+            <div id="smb-aktiviti" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-amber-50">
+                    <div class="flex justify-between items-center border-b border-gray-100 pb-3 mb-4">
+                        <h3 class="font-serif-elegant text-xl font-bold text-gray-800">Menulis Mengikut Aras SMB</h3>
+                        <span class="bg-amber-100 text-amber-700 text-xs font-semibold px-3 py-1 rounded-full">Kemahiran Menulis</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center mb-6 bg-amber-50/30 p-4 rounded-2xl border border-amber-100">
+                        <div class="md:col-span-2">
+                            <h4 class="font-bold text-amber-900 mb-1">📢 Situasi Tugasan:</h4>
+                            <p class="text-xs text-amber-950 italic leading-relaxed">
+                                "Sekolah anda akan menganjurkan Kempen Sekolah Lestari bagi memupuk kesedaran menjaga alam sekitar dan ekosistem hijau. Tuliskan siri jawapan beraras tinggi di bawah."
+                            </p>
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-2xs border border-amber-200">
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=500" alt="Alam Sekitar" class="w-full object-cover h-24">
+                        </div>
+                    </div>
+                    <form id="smb-aktiviti-form" class="space-y-4">
+                        <div class="space-y-3">
+                            <div class="p-3 bg-stone-50 rounded-xl border border-stone-200">
+                                <label class="block text-xs font-bold text-gray-600 mb-1">🧗 Aras 1: Mengingat</label>
+                                <p class="text-xs text-gray-500 mb-2">Nyatakan dua aktiviti pemeliharaan alam sekitar yang boleh dilakukan di sekolah.</p>
+                                <input type="text" required class="w-full p-2 bg-white border border-gray-300 rounded-lg text-sm focus:outline-amber-300" placeholder="Jawapan anda...">
+                            </div>
+                            <div class="p-3 bg-stone-50 rounded-xl border border-stone-200">
+                                <label class="block text-xs font-bold text-gray-600 mb-1">🧗 Aras 2: Memahami</label>
+                                <p class="text-xs text-gray-500 mb-2">Jelaskan mengapa kepentingan menjaga kelestarian kawasan sekolah perlu dititikberatkan.</p>
+                                <input type="text" required class="w-full p-2 bg-white border border-gray-300 rounded-lg text-sm focus:outline-amber-300" placeholder="Jawapan anda...">
+                            </div>
+                            <div class="p-3 bg-stone-50 rounded-xl border border-stone-200">
+                                <label class="block text-xs font-bold text-gray-600 mb-1">🧗 Aras 3: Mengaplikasi</label>
+                                <p class="text-xs text-gray-500 mb-2">Bagaimanakah anda boleh mengamalkan konsep 3R (Reduce, Reuse, Recycle) di dalam kelas?</p>
+                                <input type="text" required class="w-full p-2 bg-white border border-gray-300 rounded-lg text-sm focus:outline-amber-300" placeholder="Jawapan anda...">
+                            </div>
+                            <div class="p-3 bg-stone-50 rounded-xl border border-stone-200">
+                                <label class="block text-xs font-bold text-gray-600 mb-1">🧗 Aras 4: Menganalisis</label>
+                                <p class="text-xs text-gray-500 mb-2">Bandingkan kesan antara sekolah yang mempunyai kawasan hijau dengan sekolah yang tidak mempunyai landskap pokok.</p>
+                                <input type="text" required class="w-full p-2 bg-white border border-gray-300 rounded-lg text-sm focus:outline-amber-300" placeholder="Jawapan anda...">
+                            </div>
+                            <div class="p-3 bg-stone-50 rounded-xl border border-stone-200">
+                                <label class="block text-xs font-bold text-gray-600 mb-1">🧗 Aras 5: Menilai</label>
+                                <p class="text-xs text-gray-500 mb-2">Wajarkah hukuman denda komposit dikenakan kepada murid yang membuang sampah merata-rata? Berikan alasan anda.</p>
+                                <input type="text" required class="w-full p-2 bg-white border border-gray-300 rounded-lg text-sm focus:outline-amber-300" placeholder="Jawapan anda...">
+                            </div>
+                            <div class="p-3 bg-stone-50 rounded-xl border border-stone-200">
+                                <label class="block text-xs font-bold text-gray-600 mb-1">🧗 Aras 6: Mencipta</label>
+                                <p class="text-xs text-gray-500 mb-2">Reka satu pelan lakaran idea atau slogan kreatif baharu untuk menarik minat murid menyertai Kempen Sekolah Lestari.</p>
+                                <input type="text" required class="w-full p-2 bg-white border border-gray-300 rounded-lg text-sm focus:outline-amber-300" placeholder="Jawapan anda...">
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-400 italic">*Aktiviti ini bersambung ke bahagian borang rumusan di menu Penilaian.</p>
+                    </form>
+                </div>
+            </div>
+            <div id="smb-penilaian" class="sub-page hidden space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-amber-50">
+                    <h3 class="font-serif-elegant text-xl font-bold text-gray-800 mb-4 pb-2 border-b border-gray-100">📝 Penilaian Kemahiran Menulis SMB</h3>
+                    
+                    <form id="smb-form" onsubmit="submitSmbForm(event)" class="space-y-4">
+                        <div>
+                            <label class="block font-medium text-gray-700 mb-2">Refleksi Metakognitif Menulis:</label>
+                            <textarea id="smb-textarea" required class="w-full p-3 bg-white border border-amber-200 rounded-xl text-sm focus:outline-amber-400" rows="4" placeholder="Apakah perkara yang anda pelajari melalui aktiviti menulis menggunakan Soalan Mendaki Bukit (SMB)?"></textarea>
+                        </div>
+                        
+                        <div class="flex justify-end space-x-3 pt-2">
+                            <button type="button" onclick="saveDraftSmb()" class="bg-stone-100 hover:bg-stone-200 text-stone-700 border border-stone-300 font-medium px-5 py-2.5 rounded-xl text-sm transition-all shadow-2xs">💾 Simpan Draf</button>
+                            <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white font-medium px-5 py-2.5 rounded-xl text-sm transition-all shadow-2xs">📤 Hantar Hasil Penulisan</button>
+                        </div>
+                    </form>
+                    <div id="smb-success-msg" class="hidden bg-amber-50 border border-amber-200 text-amber-800 p-6 rounded-2xl text-center">
+                        <span class="text-3xl block mb-2">🎉</span>
+                        <p class="font-medium">Tahniah! Hasil penulisan anda telah berjaya dihantar. Terima kasih kerana berkongsi idea anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    
+    <footer class="bg-white border-t border-pink-100 py-4 mt-12 text-center text-xs text-gray-400">
+        <p>© 2026 Objek Pembelajaran Digital • Direka dengan Tema Aesthetic Pastel & Floral 🌸</p>
+    </footer>
+    
+    <script>
+        // State management variables
+        let currentPage = 'biodata';
+        let currentSubPage = 'aktiviti';
+        
+        // 10 Quiz Questions Array Data
+        const quizQuestionsData = [
+            { q: "Apakah elemen 'S' dalam SWOT berdasarkan konteks petikan sekolah?", a: "Sokongan PIBG dan pemberian peranti tablet", b: "Silibus baharu kementerian", c: "Sistem internet berkelajuan tinggi", d: "Syarikat luar ingin menaja sekolah", ans: "A" },
+            { q: "Kekangan capaian internet Wi-Fi dikategorikan dalam elemen apa?", a: "Strength", b: "Weakness", c: "Opportunity", d: "Threat", ans: "B" },
+            { q: "Minat pelbagai syarikat teknologi tempatan dikira sebagai...", a: "Kekuatan dalaman", b: "Kelemahan pengurusan", c: "Peluang luaran (Opportunity)", d: "Ancaman daripada musuh", ans: "C" },
+            { q: "Murid menyalahgunakan tablet untuk bermain game mini tersembunyi dikira...", a: "Kelebihan utama", b: "Peluang keemasan", c: "Ancaman / Cabaran (Threat)", d: "Strategi berkesan", ans: "C" },
+            { q: "Siapakah penyumbang utama peranti tablet di sekolah tersebut?", a: "Syarikat Swasta", b: "Persatuan Ibu Bapa dan Guru (PIBG)", c: "Guru Besar", d: "Murid sendiri", ans: "B" },
+            { q: "Bilakah murid boleh mengakses e-buku secara percuma?", a: "Waktu kelas bermula", b: "Semasa waktu rehat", c: "Selepas tamat sesi persekolahan", d: "Hanya pada hari Sabtu", ans: "B" },
+            { q: "Tujuan utama Program Sudut Bacaan Digital dilaksanakan adalah untuk...", a: "Meningkatkan minat membaca dalam kalangan murid", c: "Menggantikan peranan guru di dalam kelas", d: "Menandingi sekolah swasta", ans: "B" },
+            { q: "Analisis SWOT berkesan dalam membina kemahiran bahasa apa?", a: "Membaca", b: "Mendengar", c: "Bertutur", d: "Menulis", ans: "A" },
+            { q: "Elemen luaran yang boleh mendatangkan impak positif kepada masa depan dipanggil...", a: "Opportunity", b: "Strength", c: "Weakness", d: "Threat", ans: "A" },
+            { q: "Langkah penyelesaian terbaik isu internet tidak stabil dalam petikan adalah...", a: "Menutup terus program digital", b: "Menanti tajaan infrastruktur rangkaian dari syarikat teknologi tempatan", c: "Meminta murid membawa pelan data sendiri", d: "Menjual peranti tablet semula", ans: "B" }
+        ];
+        
+        // Answer keys mapping to indices
+        const ansMap = { 'A': 0, 'B': 1, 'C': 2, 'D': 3 };
+        
+        // Initialize App
+        window.onload = function() {
+            renderQuizQuestions();
+            switchPage('biodata');
+        };
+        
+        // Navigation Engine (SPA Pages)
+        function switchPage(pageId) {
+            currentPage = pageId;
+            
+            // Hide all pages
+            document.querySelectorAll('.main-page').forEach(el => el.classList.add('hidden'));
+            // Show selected page
+            document.getElementById(`page-${pageId}`).classList.remove('hidden');
+            
+            // Sembunyikan sub-navigation tab (Aktiviti/Penilaian) jika berada di halaman biodata
+            const subNav = document.getElementById('sub-nav-container');
+            if (pageId === 'biodata') {
+                subNav.classList.add('hidden');
+            } else {
+                subNav.classList.remove('hidden');
+            }
+            
+            // Reset Navbar links dynamically
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.className = "nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:bg-rose-50 text-gray-600 border border-transparent";
+            });
+            
+            const activeBtn = document.getElementById(`nav-${pageId}`);
+            if(pageId === 'swot') {
+                activeBtn.className = "nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-pink-100 text-pink-700 shadow-xs border border-pink-200";
+                switchSubPage('aktiviti');
+            } else if(pageId === 'pal') {
+                activeBtn.className = "nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-green-100 text-green-700 shadow-xs border border-green-200";
+                switchSubPage('aktiviti');
+            } else if(pageId === 'pmi') {
+                activeBtn.className = "nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-purple-100 text-purple-700 shadow-xs border border-purple-200";
+                switchSubPage('aktiviti');
+            } else if(pageId === 'smb') {
+                activeBtn.className = "nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-amber-100 text-amber-700 shadow-xs border border-amber-200";
+                switchSubPage('aktiviti');
+            } else if(pageId === 'biodata') {
+                activeBtn.className = "nav-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 bg-rose-100 text-rose-700 shadow-xs border border-rose-200";
+            }
+        }
+        
+        // Sub-page Switcher (Tabs Engine)
+        function switchSubPage(subPageId) {
+            currentSubPage = subPageId;
+            
+            // Toggle element components
+            document.querySelectorAll('.sub-page').forEach(el => el.classList.add('hidden'));
+            
+            // PENCEGAHAN RALAT: Papar sub-page hanya jika elemen tersebut wujud pada halaman aktif
+            const targetEl = document.getElementById(`${currentPage}-${subPageId}`);
+            if (!targetEl) return; 
+            
+            targetEl.classList.remove('hidden');
+            
+            // Design updating
+            const actBtn = document.getElementById('sub-nav-aktiviti');
+            const penBtn = document.getElementById('sub-nav-penilaian');
+            if(subPageId === 'aktiviti') {
+                actBtn.className = "sub-nav-btn px-6 py-2 rounded-xl font-medium shadow-xs border transition-all duration-300 bg-white border-pink-200 text-pink-700";
+                penBtn.className = "sub-nav-btn px-6 py-2 rounded-xl font-medium shadow-xs border transition-all duration-300 bg-gray-50 border-gray-200 text-gray-500 hover:bg-pink-50 hover:text-pink-600";
+            } else {
+                penBtn.className = "sub-nav-btn px-6 py-2 rounded-xl font-medium shadow-xs border transition-all duration-300 bg-white border-pink-200 text-pink-700";
+                actBtn.className = "sub-nav-btn px-6 py-2 rounded-xl font-medium shadow-xs border transition-all duration-300 bg-gray-50 border-gray-200 text-gray-500 hover:bg-pink-50 hover:text-pink-600";
+            }
+        }
+        
+        // Render MCQ Quiz
+        function renderQuizQuestions() {
+            const container = document.getElementById('quiz-questions-container');
+            container.innerHTML = '';
+            
+            quizQuestionsData.forEach((item, index) => {
+                const qBlock = document.createElement('div');
+                qBlock.className = "p-4 bg-stone-50/50 rounded-xl border border-stone-200 shadow-2xs";
+                qBlock.innerHTML = `
+                    <p class="font-medium text-sm text-gray-800 mb-2"><strong>Soalan ${index + 1}:</strong> ${item.q}</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
+                        <label class="flex items-center space-x-2 p-2 bg-white rounded-lg border border-gray-200 hover:bg-pink-50/30 cursor-pointer">
+                            <input type="radio" required name="soalan-${index}" value="A" class="accent-pink-500"> <span><strong>A.</strong> ${item.a}</span>
+                        </label>
+                        <label class="flex items-center space-x-2 p-2 bg-white rounded-lg border border-gray-200 hover:bg-pink-50/30 cursor-pointer">
+                            <input type="radio" required name="soalan-${index}" value="B" class="accent-pink-500"> <span><strong>B.</strong> ${item.b}</span>
+                        </label>
+                        <label class="flex items-center space-x-2 p-2 bg-white rounded-lg border border-gray-200 hover:bg-pink-50/30 cursor-pointer">
+                            <input type="radio" required name="soalan-${index}" value="C" class="accent-pink-500"> <span><strong>C.</strong> ${item.c}</span>
+                        </label>
+                        <label class="flex items-center space-x-2 p-2 bg-white rounded-lg border border-gray-200 hover:bg-pink-50/30 cursor-pointer">
+                            <input type="radio" required name="soalan-${index}" value="D" class="accent-pink-500"> <span><strong>D.</strong> ${item.d}</span>
+                        </label>
+                    </div>
+                `;
+                container.appendChild(qBlock);
+            });
+        }
+        
+        // PAGE 1 Forms Handler
+        function submitSwotRefleksi(e) {
+            e.preventDefault();
+            document.getElementById('swot-form').classList.add('hidden');
+            document.getElementById('swot-success-msg').classList.remove('hidden');
+        }
+        function submitQuiz(e) {
+            e.preventDefault();
+            let score = 0;
+            
+            quizQuestionsData.forEach((item, index) => {
+                const selected = document.querySelector(`input[name="soalan-${index}"]:checked`);
+                if (selected && selected.value === item.ans) {
+                    score++;
+                }
+            });
+            const percent = (score / 10) * 100;
+            document.getElementById('quiz-score').innerText = `${score}/10`;
+            document.getElementById('quiz-percentage').innerText = `${percent}%`;
+            let motivation = "";
+            if(percent >= 80) motivation = "🌟 Cemerlang! Anda mempunyai kemahiran membaca dan menganalisis yang sangat tajam!";
+            else if(percent >= 50) motivation = "👍 Syabas! Keputusan yang baik. Teruskan usaha membaca dengan lebih kritis.";
+            else motivation = "📚 Jangan putus asa. Mari baca semula petikan rencana dan cuba lagi!";
+            document.getElementById('quiz-motivation').innerText = motivation;
+            document.getElementById('quiz-form').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+        }
+        function resetQuiz() {
+            document.getElementById('quiz-form').reset();
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-form').classList.remove('hidden');
+        }
+        
+        // PAGE 2 Form Handler
+        function submitPalForm(e) {
+            e.preventDefault();
+            document.getElementById('pal-form').classList.add('hidden');
+            document.getElementById('pal-success-msg').classList.remove('hidden');
+        }
+        
+        // PAGE 3 Audio Simulation Handler
+        function controlAudio(action) {
+            const dot = document.getElementById('record-status-dot');
+            const txt = document.getElementById('record-status-text');
+            const btnStart = document.getElementById('btn-record-start');
+            const btnStop = document.getElementById('btn-record-stop');
+            const btnPlay = document.getElementById('btn-record-play');
+            if(action === 'start') {
+                dot.className = "w-3 h-3 rounded-full bg-red-500 animate-ping block";
+                txt.innerText = "🔴 Sedang Merakam Suara Idea PMI Anda...";
+                btnStart.disabled = true;
+                btnStart.className = "bg-gray-200 text-gray-400 px-4 py-2 rounded-xl text-sm font-medium transition-all cursor-not-allowed";
+                btnStop.disabled = false;
+                btnStop.className = "bg-stone-700 hover:bg-stone-800 text-white px-4 py-2 rounded-xl text-sm font-medium transition-all";
+            } else if(action === 'stop') {
+                dot.className = "w-3 h-3 rounded-full bg-amber-500 block";
+                txt.innerText = "⏸️ Rakaman disimpan. Sedia untuk didengar semula.";
+                btnStop.disabled = true;
+                btnStop.className = "bg-gray-200 text-gray-400 px-4 py-2 rounded-xl text-sm font-medium transition-all cursor-not-allowed";
+                btnPlay.disabled = false;
+                btnPlay.className = "bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl text-sm font-medium transition-all shadow-xs";
+            } else if(action === 'play') {
+                dot.className = "w-3 h-3 rounded-full bg-green-500 block";
+                txt.innerText = "🔊 Memutar semula rakaman suara simulasi...";
+                setTimeout(() => {
+                    dot.className = "w-3 h-3 rounded-full bg-gray-400 block";
+                    txt.innerText = "Sedia untuk merakam semula.";
+                    btnStart.disabled = false;
+                    btnStart.className = "bg-rose-500 hover:bg-rose-600 text-white px-4 py-2 rounded-xl text-sm font-medium transition-all shadow-xs";
+                    btnPlay.disabled = true;
+                    btnPlay.className = "bg-gray-200 text-gray-400 px-4 py-2 rounded-xl text-sm font-medium transition-all cursor-not-allowed";
+                }, 3000);
+            }
+        }
+        function submitPmiForm(e) {
+            e.preventDefault();
+            document.getElementById('pmi-form').classList.add('hidden');
+            document.getElementById('pmi-success-msg').classList.remove('hidden');
+        }
+        
+        // PAGE 4 Form Handlers
+        function saveDraftSmb() {
+            const val = document.getElementById('smb-textarea').value;
+            alert("💾 Draf Refleksi Anda Telah Disimpan: \n" + (val ? `"${val.substring(0, 40)}..."` : "Ruangan teks kosong."));
+        }
+        function submitSmbForm(e) {
+            e.preventDefault();
+            document.getElementById('smb-form').classList.add('hidden');
+            document.getElementById('smb-success-msg').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
